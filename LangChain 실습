@@ -18,3 +18,18 @@ chat_template = ChatPromptTemplate.from_messages(
         ("human", "{user_input}"),
     ]
 )
+
+
+# 실습(Streaming)
+from langchain_openai import ChatOpenAI
+from langchain_core.messages import HumanMessage
+
+chat = ChatOpenAI(
+    base_url="https://api.gbcloud.ai/v1",
+    api_key="sk-dev-2n5dDm8HzhuJvvVx6iiTPQeEO2vI1gnh",
+    model="gpt-oss-20b",
+    temperature=0.7,
+)
+
+for chunk in chat.stream("달에 관한 시를 써줘"):
+    print(chunk.content, end=" ", flush=True)
