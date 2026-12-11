@@ -1,7 +1,7 @@
-langchain 라이브러리 설치
-!pip install langchain openai anthropic langchain-openai langchain-anthropic
+# langchain 라이브러리 설치
+# !pip install langchain openai anthropic langchain-openai langchain-anthropic
 
-첫 번째 실습코드(System message, Human message, AI Message 입력)
+# 첫 번째 실습코드(System message, Human message, AI Message 입력)
 
 # langchain 실습[ChatPromptTemplate]
 
