@@ -1,0 +1,699 @@
+Relation,Total_size,Width,Area
+kop_pa_bbnd,3305 MB,3305,3465543680
+koa_anvm_land,2316 MB,2316,2428502016
+kop_pp_bbnd,1551 MB,1551,1626341376
+kob_ba_bldg,1356 MB,1356,1421869056
+z_ngims_n3l_f0010000,986 MB,986,1033895936
+z_ngims_n3a_d0020000,982 MB,982,1029701632
+koa_ngi_view,955 MB,955,1001390080
+t50_d001,862 MB,862,903872512
+z_ngims_n3a_d0010000,821 MB,821,860880896
+koa_pop_info,779 MB,779,816840704
+tl_spbd_buld,740 MB,740,775946240
+kob_sl_cstrm,590 MB,590,618659840
+pfla_residentpop_pos,536 MB,536,562036736
+kot_ea_lndcov,444 MB,444,465567744
+kot_ea_ecna,433 MB,433,454033408
+z_fsdi_forestmap,428 MB,428,448790528
+z_ngims_n3p_c0285311,417 MB,417,437256192
+kob_ra_road,415 MB,415,435159040
+koa_kdm3010d,410 MB,410,429916160
+z_fsdi_forestsitemap,367 MB,367,384827392
+kot_ea_envgrd,356 MB,356,373293056
+kob_ra_road_block,356 MB,356,373293056
+kot_b_uf801,354 MB,354,371195904
+frl_forest_as,336 MB,336,352321536
+t50_d002,332 MB,332,348127232
+kot_b_use_rgn,298 MB,298,312475648
+koa_ngi_naindex,251 MB,251,263192576
+z_flis_fu_fm200,227 MB,227,238026752
+pfla_ub_ft_road_polygon,218 MB,218,228589568
+kob_rl_croad,211 MB,211,221249536
+kop_pp_bbnd_ais,209 MB,209,219152384
+z_sis_asit_soildra_area,188 MB,188,197132288
+rsm_ra_road,169 MB,169,177209344
+z_sis_asit_vldsoildep_area,169 MB,169,177209344
+kot_b_uq112,167 MB,167,175112192
+z_ngims_n3p_f0020000,159 MB,159,166723584
+z_kpms_dk_kind,158 MB,158,165675008
+kot_b_um000,149 MB,149,156237824
+admin_emd,123 MB,123,128974848
+z_sis_asit_sur_ston_area,122 MB,122,127926272
+koa_ngi_naindex1,116 MB,116,121634816
+kob_tl_link3,115 MB,115,120586240
+tl_sprd_manage,115 MB,115,120586240
+kot_b_uq113,111 MB,111,116391936
+f001,95 MB,95,99614720
+pfla_road_junction,93 MB,93,97517568
+z_ngims_n3l_c0070000,85 MB,85,89128960
+z_agrix_lt_c_ue102,85 MB,85,89128960
+kot_b_ue102,84 MB,84,88080384
+pfla_road_network,83 MB,83,87031808
+kob_sa_strm,82 MB,82,85983232
+rsm_rl_road,82 MB,82,85983232
+koa_ngi_bdindex3,80 MB,80,83886080
+koa_ngi_bdindex1,79 MB,79,82837504
+f10_trn_roadbnd,74 MB,74,77594624
+t10_d001,74 MB,74,77594624
+rsa_ica_pl_o_d_zone_sgg,71 MB,71,74448896
+koa_ngi_bdindex4,70 MB,70,73400320
+tb_ch_holout,70 MB,70,73400320
+rsa_femis_pp,67 MB,67,70254592
+t50_c007,67 MB,67,70254592
+koa_ngi_bdindex2,65 MB,65,68157440
+kot_b_uq161,63 MB,63,66060288
+koa_ngi_naindex2,61 MB,61,63963136
+koa_ngi_naindex3,60 MB,60,62914560
+z_ngims_n3l_c0050000,59 MB,59,61865984
+z_ngims_n3a_e0032111,59 MB,59,61865984
+kob_sa_lake,58 MB,58,60817408
+tb_ch_strout,55 MB,55,57671680
+f10_trn_roadcntl,55 MB,55,57671680
+t50_c005,51 MB,51,53477376
+z_ngims_n3a_g0020000,51 MB,51,53477376
+z_hgis_tb_ch_holout,50 MB,50,52428800
+z_flis_fu_fa119,48 MB,48,50331648
+kop_aa_ri,41 MB,41,42991616
+t50_g002,39 MB,39,40894464
+t10_b002,38 MB,38,39845888
+z_vulnerabilty_wgs_p,37 MB,37,38797312
+admin_sgg_present,35 MB,35,36700160
+kot_b_ue101,33 MB,33,34603008
+z_scs_wgs_p,32 MB,32,33554432
+d002,32 MB,32,33554432
+d001,32 MB,32,33554432
+b001,32 MB,32,33554432
+z_ngims_n3l_f0030000,29 MB,29,30408704
+z_agrix_lt_c_ue101,28 MB,28,29360128
+z_flis_fu_fp100,28 MB,28,29360128
+kob_tp_node3,27 MB,27,28311552
+z_flowsystem_wgs_p,26 MB,26,27262976
+rdm_ica_zone_of_life,25 MB,25,26214400
+tb_ch_holin,25 MB,25,26214400
+t50_f003,24 MB,24,25165824
+z_upis_c_uq112,23 MB,23,24117248
+kot_b_uo301,23 MB,23,24117248
+z_ngims_n3p_h0040000,23 MB,23,24117248
+koa_ngi_naindex4,21 MB,21,22020096
+z_ngims_n3l_g0030000,21 MB,21,22020096
+z_aquifer_wgs_p,20 MB,20,20971520
+rsa_ica_pa_life_zone,20 MB,20,20971520
+f51200,19 MB,19,19922944
+a002,19 MB,19,19922944
+kot_b_uo101,18 MB,18,18874368
+z_upis_c_uq113,17 MB,17,17825792
+koa_sys_zipcode,17 MB,17,17825792
+z_ngims_n3l_b0020000,16 MB,16,16777216
+z_ngims_n3l_f0040000,16 MB,16,16777216
+a001,16 MB,16,16777216
+e00801,16 MB,16,16777216
+kot_b_uq111,16 MB,16,16777216
+kot_b_uj301,16 MB,16,16777216
+kob_tl_majorroad,14 MB,14,14680064
+t50_g003,14 MB,14,14680064
+z_potentionmetric_wgs_l,14 MB,14,14680064
+z_agrix_fis_c_fd003,14 MB,14,14680064
+z_lineamentdensity_wgs_p,14 MB,14,14680064
+t50_b002,13 MB,13,13631488
+z_agrix_fis_c_fd002,13 MB,13,13631488
+z_sis_asit_deepsoil_qlt_area,12 MB,12,12582912
+t10_g003,12 MB,12,12582912
+t50_c028,11 MB,11,11534336
+t10_f002,11 MB,11,11534336
+kot_b_uj201,10 MB,10,10485760
+e00803,9864 kB,9864,10100736
+t50_f004,9480 kB,9480,9707520
+z_upis_c_uq151,9448 kB,9448,9674752
+z_ngims_n3a_a0070000,9336 kB,9336,9560064
+t10_c028,9320 kB,9320,9543680
+t50_a007,9248 kB,9248,9469952
+kot_b_uq162,9000 kB,9000,9216000
+t10_c024,8304 kB,8304,8503296
+z_wams_wkmmbsn_g,7776 kB,7776,7962624
+f51100,7520 kB,7520,7700480
+t10_a008,7480 kB,7480,7659520
+z_ngims_n3l_a0033320,7472 kB,7472,7651328
+pfla_emd_pop,7168 kB,7168,7340032
+t10_f004,7160 kB,7160,7331840
+z_rdzms_tb_rdz311,7144 kB,7144,7315456
+z_agrix_fis_c_fd001,7120 kB,7120,7290880
+kop_aa_emd,6968 kB,6968,7135232
+e002,6840 kB,6840,7004160
+z_flis_fu_fa111,6464 kB,6464,6619136
+t10_d003,6432 kB,6432,6586368
+kot_b_uq165,6336 kB,6336,6488064
+kop_aa_hemd,6248 kB,6248,6397952
+z_ngims_n3a_h0010000,6216 kB,6216,6365184
+z_rimgis_wkml2riv_g,6000 kB,6000,6144000
+t50_e003,5952 kB,5952,6094848
+kot_b_uf301,5896 kB,5896,6037504
+t50_h004,5800 kB,5800,5939200
+t50_f002,5720 kB,5720,5857280
+kot_b_zn002,5712 kB,5712,5849088
+f002,5688 kB,5688,5824512
+t50_a003,5376 kB,5376,5505024
+z_flis_fu_qa410,5368 kB,5368,5496832
+tb_ch_lnetc,5032 kB,5032,5152768
+z_flis_fu_fe100,5000 kB,5000,5120000
+z_ngims_n3l_c0060000,4840 kB,4840,4956160
+pfla_ub_ft_green_polygon,4768 kB,4768,4882432
+z_flis_fu_fk300,4648 kB,4648,4759552
+e00805,4624 kB,4624,4734976
+kot_b_uq128,4608 kB,4608,4718592
+admin_sgg,4544 kB,4544,4653056
+admin_sgg_simp,4544 kB,4544,4653056
+z_ngims_n3a_c0186115,4152 kB,4152,4251648
+z_flis_fu_ma100,4112 kB,4112,4210688
+z_wams_wkmbsn_g,4064 kB,4064,4161536
+z_lhhis_lm_block_plan,4016 kB,4016,4112384
+g002,3976 kB,3976,4071424
+t50_c006,3776 kB,3776,3866624
+kot_b_uf151,3696 kB,3696,3784704
+kop_admin_code,3688 kB,3688,3776512
+t10_c007,3680 kB,3680,3768320
+t10_c022,3656 kB,3656,3743744
+la_ch_pmpg,3608 kB,3608,3694592
+t10_g002,3592 kB,3592,3678208
+t10_f003,3576 kB,3576,3661824
+t10_h003,3576 kB,3576,3661824
+z_foreston_road_climb,3512 kB,3512,3596288
+kot_b_um102,3456 kB,3456,3538944
+z_flis_fu_fa129,3432 kB,3432,3514368
+t10_e003,3424 kB,3424,3506176
+z_ec_wgs_l,3408 kB,3408,3489792
+spatial_ref_sys,3408 kB,3408,3489792
+kot_b_ui201,3256 kB,3256,3334144
+t10_c005,3136 kB,3136,3211264
+kot_b_um732,2928 kB,2928,2998272
+kob_tl_crail,2888 kB,2888,2957312
+kot_b_uq114,2800 kB,2800,2867200
+z_wams_wkmbbsn_g,2672 kB,2672,2736128
+kot_b_ue301,2648 kB,2648,2711552
+z_kfdrs_sigu_grade_new,2608 kB,2608,2670592
+kot_b_uf811,2600 kB,2600,2662400
+kot_b_uf602,2520 kB,2520,2580480
+rsa_dev_frdv,2504 kB,2504,2564096
+z_usfs_gtn_ffb02_a,2504 kB,2504,2564096
+z_ngims_n3l_e0080000,2416 kB,2416,2473984
+f51300,2344 kB,2344,2400256
+pfla_ub_ft_plaza_polygon,2312 kB,2312,2367488
+kot_b_uq164,2288 kB,2288,2342912
+z_ilis_dam_yoj,2232 kB,2232,2285568
+c005,2216 kB,2216,2269184
+g001,2208 kB,2208,2260992
+e003,2064 kB,2064,2113536
+kot_b_um101,2040 kB,2040,2088960
+kot_b_um710,2008 kB,2008,2056192
+kot_b_ub201,1984 kB,1984,2031616
+z_ngims_n3p_e0042326,1976 kB,1976,2023424
+t50_c018,1904 kB,1904,1949696
+kot_b_uh212,1872 kB,1872,1916928
+admin_sid,1824 kB,1824,1867776
+admin_sid_simp,1824 kB,1824,1867776
+t10_c041,1816 kB,1816,1859584
+kop_aa_hsgg,1752 kB,1752,1794048
+kot_b_uq129,1736 kB,1736,1777664
+t50_a008,1720 kB,1720,1761280
+kop_aa_sgg,1720 kB,1720,1761280
+pfla_sgg_pop,1704 kB,1704,1744896
+z_flis_fu_oc100,1664 kB,1664,1703936
+koa_sys_user_log,1624 kB,1624,1662976
+z_upis_c_uq156,1616 kB,1616,1654784
+kot_b_uf901,1552 kB,1552,1589248
+kot_b_ub210,1552 kB,1552,1589248
+t50_e008,1552 kB,1552,1589248
+z_upis_c_uq153,1528 kB,1528,1564672
+wrk_rcmp,1504 kB,1504,1540096
+t10_h004,1496 kB,1496,1531904
+z_ngims_n3l_c0520000,1496 kB,1496,1531904
+kot_b_uf132,1496 kB,1496,1531904
+z_basn_wgs_p,1480 kB,1480,1515520
+z_ngims_n3p_h0020000,1416 kB,1416,1449984
+t50_e004,1408 kB,1408,1441792
+e001,1392 kB,1392,1425408
+t10_c053,1360 kB,1360,1392640
+e00802,1344 kB,1344,1376256
+z_directionofflow_wgs_l,1344 kB,1344,1376256
+t50_c052,1328 kB,1328,1359872
+t10_a003,1296 kB,1296,1327104
+c00500,1280 kB,1280,1310720
+kot_b_uf601,1224 kB,1224,1253376
+z_flis_fu_mi100,1224 kB,1224,1253376
+z_rimgis_wkmnriv_g,1208 kB,1208,1236992
+a001_l,1176 kB,1176,1204224
+t50_h002,1160 kB,1160,1187840
+pfla_ub_ft_park_nh_polygon,1160 kB,1160,1187840
+z_ngims_n3a_a0053326,1136 kB,1136,1163264
+t50_h001,1136 kB,1136,1163264
+z_upis_c_uq111,1120 kB,1120,1146880
+kop_aa_sid,1120 kB,1120,1146880
+koa_ngi_naindex5,1112 kB,1112,1138688
+t10_e006,1072 kB,1072,1097728
+t50_c029,1064 kB,1064,1089536
+kot_b_um740,1064 kB,1064,1089536
+z_agrix_fis_c_fd006,1056 kB,1056,1081344
+z_flis_fu_fk100,1024 kB,1024,1048576
+z_ngims_n3a_c0290000,1008 kB,1008,1032192
+koa_sys_user,1000 kB,1000,1024000
+pfla_ub_ft_green,968 kB,968,991232
+t10_h001,928 kB,928,950272
+kot_b_uq101,928 kB,928,950272
+z_pollutionsource_wgs_t,920 kB,920,942080
+z_hgis_chl_spcn_as,912 kB,912,933888
+frl_frpt_ps,912 kB,912,933888
+z_flis_fu_fn100,856 kB,856,876544
+z_upis_c_uq128,848 kB,848,868352
+z_flis_fu_fa125,840 kB,840,860160
+z_flis_fu_fo100,840 kB,840,860160
+z_momaf_wgis_pla_abs,824 kB,824,843776
+z_ngims_n3a_c0423365,784 kB,784,802816
+kot_b_uq163,776 kB,776,794624
+rsa_dev_widearea,768 kB,768,786432
+t50_c042,760 kB,760,778240
+h004,752 kB,752,770048
+z_stiffdiagram_wgs_p,744 kB,744,761856
+z_flis_fu_dv100,736 kB,736,753664
+z_ngims_n3l_e0060000,736 kB,736,753664
+kot_b_uq122,728 kB,728,745472
+kot_b_um760,712 kB,712,729088
+kot_b_uh101,688 kB,688,704512
+pfla_ub_ft_school,688 kB,688,704512
+kop_aa_hsid,672 kB,672,688128
+z_momaf_wgis_pla_jun,656 kB,656,671744
+e005,656 kB,656,671744
+z_momaf_wgis_npark_gug,648 kB,648,663552
+kot_b_un501,640 kB,640,655360
+kop_aa_emd_view,624 kB,624,638976
+z_lineament_wgs_l,624 kB,624,638976
+z_hgis_chl_pmpg_as,616 kB,616,630784
+t50_e006,616 kB,616,630784
+kot_b_uq123,584 kB,584,598016
+b002,576 kB,576,589824
+t10_c039,576 kB,576,589824
+t10_a004,576 kB,576,589824
+pfla_ub_ft_public,568 kB,568,581632
+kot_b_um711,568 kB,568,581632
+t50_h005,552 kB,552,565248
+t10_a007,552 kB,552,565248
+z_momaf_wgis_pla_use,544 kB,544,557056
+koa_sys_metadata,528 kB,528,540672
+z_ngims_n3a_a0080000,528 kB,528,540672
+z_momaf_wgis_area_fishery,528 kB,528,540672
+pfla_ub_ft_park,520 kB,520,532480
+tb_ch_trench,520 kB,520,532480
+pfla_ub_ft_park_ch_polygon,512 kB,512,524288
+kot_b_uq126,512 kB,512,524288
+z_ngims_n3a_c0390000,512 kB,512,524288
+z_ngims_n3p_h0059153,512 kB,512,524288
+z_agrix_fis_c_fd004,504 kB,504,516096
+kot_b_uf401,504 kB,504,516096
+z_upis_c_uq144,504 kB,504,516096
+z_upis_c_uq161,504 kB,504,516096
+kot_b_um712,488 kB,488,499712
+t10_a015,480 kB,480,491520
+z_nbns_bmkpt,472 kB,472,483328
+z_ilis_dam_yuch,464 kB,464,475136
+z_momaf_wgis_npark_do,464 kB,464,475136
+z_flis_fu_fk400,456 kB,456,466944
+tb_ch_bound,448 kB,448,458752
+bas_sc,448 kB,448,458752
+t50_a010,440 kB,440,450560
+rsa_dev_frdv_point,432 kB,432,442368
+kot_b_ud801,416 kB,416,425984
+z_rimgis_wkml1riv_g,416 kB,416,425984
+t10_a005,416 kB,416,425984
+kot_b_uf141,408 kB,408,417792
+z_rdzms_tb_rdz312,408 kB,408,417792
+t10_c049,400 kB,400,409600
+t10_c023,392 kB,392,401408
+z_depthgroundwater_wgs_l,384 kB,384,393216
+t10_c052,384 kB,384,393216
+kot_b_uq167,368 kB,368,376832
+z_momaf_wgis_pla_row,368 kB,368,376832
+z_upis_c_uq155,368 kB,368,376832
+koa_ngi_indexbase,360 kB,360,368640
+z_ngims_n3a_a0100000,360 kB,360,368640
+z_smss_safe182,360 kB,360,368640
+t10_c017,352 kB,352,360448
+z_ilis_dam_yod,344 kB,344,352256
+z_hgis_tb_ch_bound,344 kB,344,352256
+kot_b_uj401,336 kB,336,344064
+z_lhhis_lm_zone,336 kB,336,344064
+z_hgis_chl_ungr_as,328 kB,328,335872
+pfla_ub_ft_welfare,320 kB,320,327680
+kot_b_uo601,320 kB,320,327680
+a008,320 kB,320,327680
+a007,304 kB,304,311296
+vi_bzonecode,296 kB,296,303104
+z_ilis_dam_dan,296 kB,296,303104
+t50_c039,288 kB,288,294912
+pfla_ub_ft_park_ch,288 kB,288,294912
+t10_c051,288 kB,288,294912
+z_ngims_n3p_d0030000,280 kB,280,286720
+rsa_ksic_code,280 kB,280,286720
+t50_d003,280 kB,280,286720
+z_fault_wgs_l,280 kB,280,286720
+z_upis_c_uq114,272 kB,272,278528
+t10_c006,264 kB,264,270336
+z_agrix_fis_c_fd005,256 kB,256,262144
+bas_clb,256 kB,256,262144
+kot_b_zn001,256 kB,256,262144
+z_ngims_n3p_c0310000,248 kB,248,253952
+z_ngims_n3l_a0123373,240 kB,240,245760
+z_kahs_nvrqs_bury,232 kB,232,237568
+t50_a012,232 kB,232,237568
+f50600,224 kB,224,229376
+t10_c025,224 kB,224,229376
+z_ngims_n3a_a0110020,224 kB,224,229376
+z_flis_fu_ms220,224 kB,224,229376
+c01500,224 kB,224,229376
+z_hydrogeologicuint_wgs_p,216 kB,216,221184
+kot_b_up201,208 kB,208,212992
+t50_c010,208 kB,208,212992
+koa_mart_createlayer,208 kB,208,212992
+t10_c038,208 kB,208,212992
+pfla_ub_ft_parking,200 kB,200,204800
+t10_c050,192 kB,192,196608
+z_upis_c_uq152,192 kB,192,196608
+kot_b_ug101,184 kB,184,188416
+kot_b_um221,184 kB,184,188416
+pfla_ub_ft_plaza,176 kB,176,180224
+pfla_ub_ft_school_ele,176 kB,176,180224
+z_upis_c_uq129,176 kB,176,180224
+koa_mart_manager,176 kB,176,180224
+t50_a009,168 kB,168,172032
+t10_e004,168 kB,168,172032
+z_flis_fu_mr100,168 kB,168,172032
+kot_b_um910,168 kB,168,172032
+t50_c031,168 kB,168,172032
+a00700,160 kB,160,163840
+t50_c044,160 kB,160,163840
+z_ngims_n3p_c0330000,152 kB,152,155648
+kot_b_um211,152 kB,152,155648
+z_upis_c_uq154,152 kB,152,155648
+kot_b_uq102,152 kB,152,155648
+pfla_ub_ft_park_nh,152 kB,152,155648
+t10_a014,152 kB,152,155648
+z_rims_reserv_loc,144 kB,144,147456
+kop_ap_sgg,144 kB,144,147456
+f00200,144 kB,144,147456
+z_ngims_n3a_c0443363,136 kB,136,139264
+kot_b_uq166,136 kB,136,139264
+kot_b_ud602,136 kB,136,139264
+kot_b_ud901,136 kB,136,139264
+kot_b_ub501,136 kB,136,139264
+koa_mart_fieldinfo,128 kB,128,131072
+kot_b_uf101,128 kB,128,131072
+t10_c042,128 kB,128,131072
+t50_a011,128 kB,128,131072
+t50_c032,120 kB,120,122880
+koa_ngi_baindex,120 kB,120,122880
+pfla_ub_ft_park_cn_polygon,120 kB,120,122880
+t10_c040,120 kB,120,122880
+z_weis_pla_facility_detail_v,120 kB,120,122880
+z_momaf_wgis_pla_talk,120 kB,120,122880
+kot_b_ub331,112 kB,112,114688
+z_ngims_n3a_a0090000,112 kB,112,114688
+z_ngims_n3a_c0305316,112 kB,112,114688
+koa_pop_info_j,112 kB,112,114688
+pfla_ub_ft_park_sm_polygon,112 kB,112,114688
+t50_c033,112 kB,112,114688
+kot_b_um731,104 kB,104,106496
+a010,104 kB,104,106496
+kot_b_uo000,104 kB,104,106496
+kot_b_ud210,104 kB,104,106496
+kot_b_ul201,104 kB,104,106496
+z_ngims_n3a_a0063321,104 kB,104,106496
+kot_b_uo701,104 kB,104,106496
+t50_c043,104 kB,104,106496
+kot_b_uq121,104 kB,104,106496
+z_ngims_n3l_c0325315,104 kB,104,106496
+z_sgis_smpt_lyr,104 kB,104,106496
+kot_b_ue401,96 kB,96,98304
+z_hgis_chl_regs_as,96 kB,96,98304
+z_ngims_n3p_c0380000,96 kB,96,98304
+z_momaf_wgis_area_eco,96 kB,96,98304
+kot_b_ub930,96 kB,96,98304
+z_upis_c_uq126,96 kB,96,98304
+kot_b_ub701,96 kB,96,98304
+h00100,96 kB,96,98304
+z_ngims_n3a_c0032254,96 kB,96,98304
+z_upis_c_uq121,96 kB,96,98304
+t10_c036,96 kB,96,98304
+z_upis_c_uq141,96 kB,96,98304
+kot_b_uq127,96 kB,96,98304
+z_upis_c_uq158,88 kB,88,90112
+kot_b_uf201,88 kB,88,90112
+use_fport_sea,88 kB,88,90112
+z_ngims_n3a_c0430000,88 kB,88,90112
+kot_b_ui310,88 kB,88,90112
+t50_a006,88 kB,88,90112
+kot_b_ud401,88 kB,88,90112
+z_momaf_wgis_ie_ilban,88 kB,88,90112
+z_upis_c_uq122,88 kB,88,90112
+t10_c029,88 kB,88,90112
+z_momaf_wgis_tport_sea,88 kB,88,90112
+kot_b_uq124,88 kB,88,90112
+rsa_city_info,80 kB,80,81920
+kot_b_ud601,80 kB,80,81920
+pfla_ub_ft_school_etc,80 kB,80,81920
+z_sgis_gwmpt_sido,80 kB,80,81920
+kot_b_uf701,80 kB,80,81920
+kot_b_ue601,80 kB,80,81920
+t10_a010,80 kB,80,81920
+z_momaf_wgis_ie_gugga,80 kB,80,81920
+spe_rdpa,80 kB,80,81920
+con_npark,80 kB,80,81920
+use_fport_land,80 kB,80,81920
+kot_b_um730,80 kB,80,81920
+kot_b_uq151,80 kB,80,81920
+la_ch_pmmr,72 kB,72,73728
+kot_b_ui501,72 kB,72,73728
+rsa_ica_pp_life_zone,72 kB,72,73728
+z_flis_fu_fk500,72 kB,72,73728
+kot_b_ud902,72 kB,72,73728
+pfla_ub_ft_school_hig,72 kB,72,73728
+kot_b_ui701,72 kB,72,73728
+z_upis_c_uq123,72 kB,72,73728
+pfla_ub_ft_school_mid,72 kB,72,73728
+kot_b_ud301,72 kB,72,73728
+t10_c033,72 kB,72,73728
+kot_b_ue201,72 kB,72,73728
+kot_b_ui401,72 kB,72,73728
+z_weis_wqs_site_manual_d,72 kB,72,73728
+t10_c034,64 kB,64,65536
+t50_c038,64 kB,64,65536
+z_momaf_wgis_npark_gun,64 kB,64,65536
+z_weis_wqs_site_manual_a,64 kB,64,65536
+z_nbns_tript,64 kB,64,65536
+z_sgis_gwmpt_chg,64 kB,64,65536
+z_weis_rfobsif,64 kB,64,65536
+z_momaf_wgis_tport_land,64 kB,64,65536
+z_momaf_wgis_tport_newport,64 kB,64,65536
+z_momaf_wgis_reclamation_research,64 kB,64,65536
+z_ngims_n3a_a0191221,64 kB,64,65536
+z_ngims_n3a_c0270000,64 kB,64,65536
+use_ie,64 kB,64,65536
+t10_a009,56 kB,56,57344
+t10_c010,56 kB,56,57344
+kot_b_um901,56 kB,56,57344
+pfla_ub_ft_market,56 kB,56,57344
+z_upis_c_uq131,56 kB,56,57344
+t50_c034,56 kB,56,57344
+spe_mbmfpa,56 kB,56,57344
+use_port_land,56 kB,56,57344
+use_port_sea,56 kB,56,57344
+z_upis_c_uq171,56 kB,56,57344
+kot_b_uh501,56 kB,56,57344
+z_ngims_n3p_c0340000,56 kB,56,57344
+z_weis_fwobsif,56 kB,56,57344
+t10_h005,56 kB,56,57344
+koa_ngi_area,56 kB,56,57344
+t10_c037,56 kB,56,57344
+pfla_ub_ft_school_pre,56 kB,56,57344
+z_momaf_wgis_area_wet,56 kB,56,57344
+c04142,56 kB,56,57344
+z_momaf_wgis_cport_land,56 kB,56,57344
+kot_b_ud603,56 kB,56,57344
+kot_b_ub811,56 kB,56,57344
+z_weis_wlobsif,56 kB,56,57344
+pfla_ub_ft_park_sm,56 kB,56,57344
+z_sgis_gis_golf,48 kB,48,49152
+t50_c016,48 kB,48,49152
+t10_c035,48 kB,48,49152
+t50_a019,48 kB,48,49152
+con_frca,48 kB,48,49152
+z_ngims_n3p_c0556354,48 kB,48,49152
+z_ngims_n3p_c0210000,48 kB,48,49152
+z_ilis_dam_pdan,48 kB,48,49152
+z_nsnms_not_site_nm,48 kB,48,49152
+z_weis_pla_facility_detail_w,48 kB,48,49152
+t50_e007,48 kB,48,49152
+z_weis_pla_facility_detail_l,48 kB,48,49152
+z_momaf_wgis_farm_fish,48 kB,48,49152
+z_upis_c_uq157,48 kB,48,49152
+t50_c021,48 kB,48,49152
+t10_c047,48 kB,48,49152
+wrk_farm,48 kB,48,49152
+z_weis_wtobsif,48 kB,48,49152
+z_ngims_n3p_c0160000,48 kB,48,49152
+z_flis_fu_fk200,48 kB,48,49152
+t50_c008,48 kB,48,49152
+z_weis_tac_con,48 kB,48,49152
+z_momaf_wgis_reclamation_plan,48 kB,48,49152
+h002,48 kB,48,49152
+z_momaf_wgis_cport_sea,48 kB,48,49152
+t50_c013,48 kB,48,49152
+rsc_nmo,40 kB,40,40960
+z_ngims_n3p_c0130000,40 kB,40,40960
+z_ngims_n3p_c0125335,40 kB,40,40960
+z_ngims_n3a_d0040000,40 kB,40,40960
+rsa_port_pp,40 kB,40,40960
+t50_c003,40 kB,40,40960
+t50_c001,40 kB,40,40960
+rsa_road_ic_pp,40 kB,40,40960
+kot_b_ud610,40 kB,40,40960
+t50_a013,40 kB,40,40960
+z_ngims_n3l_a0222257,40 kB,40,40960
+z_ngims_n3l_c0080000,40 kB,40,40960
+kot_b_un201,40 kB,40,40960
+z_momaf_wgis_reclamation_comp,40 kB,40,40960
+z_ngims_n3p_c0090000,40 kB,40,40960
+z_ngims_n3p_a0131122,40 kB,40,40960
+t50_a022,40 kB,40,40960
+t50_a021,40 kB,40,40960
+z_momaf_wgis_farm_dsm,40 kB,40,40960
+t50_c002,40 kB,40,40960
+z_ngims_n3p_a0180000,40 kB,40,40960
+z_ngims_n3p_a0210000,40 kB,40,40960
+rsc_wpa,40 kB,40,40960
+z_ngims_n3p_c0152261,40 kB,40,40960
+z_ngims_n3p_c0200000,40 kB,40,40960
+z_ngims_n3p_c0260000,40 kB,40,40960
+t10_a006,40 kB,40,40960
+z_momaf_wgis_ie_nonggong,40 kB,40,40960
+t10_a012,40 kB,40,40960
+z_ngims_n3p_c0142263,40 kB,40,40960
+z_ngims_n3p_c0190000,40 kB,40,40960
+z_momaf_wgis_farm_myk,40 kB,40,40960
+t50_c009,40 kB,40,40960
+z_ngims_n3p_c0540000,40 kB,40,40960
+z_ngims_n3p_f0057215,40 kB,40,40960
+z_ngims_n3p_e0072325,40 kB,40,40960
+t10_c008,40 kB,40,40960
+rsa_trans_pp,40 kB,40,40960
+t50_c014,40 kB,40,40960
+t10_a019,40 kB,40,40960
+pfla_ub_ft_school_spe,40 kB,40,40960
+t10_c011,40 kB,40,40960
+t10_c012,40 kB,40,40960
+t50_c019,40 kB,40,40960
+kot_b_uo201,40 kB,40,40960
+pfla_ub_ft_park_cn,40 kB,40,40960
+z_section_wgs_l,40 kB,40,40960
+t10_c014,40 kB,40,40960
+t10_c016,40 kB,40,40960
+kot_b_uj501,40 kB,40,40960
+pfla_ub_ft_medical,40 kB,40,40960
+kot_b_up401,40 kB,40,40960
+t50_c012,40 kB,40,40960
+t10_e007,40 kB,40,40960
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+,,,
+rastbandarg,0 bytes,,
+geometry_columns,0 bytes,,
+geography_columns,0 bytes,,
+geometry_dump,0 bytes,,
